@@ -1,12 +1,99 @@
-h1 {
-  padding-left: 30px;
+/* Fonte limpa e moderna em toda a página */
+body {
+  background-color: #ffffff;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color: #111827;
+  margin: 0;
 }
 
-p {
-  color: darkgray;
+/* Garante que o contentor fica centrado, com margem nas laterais e espaço em cima */
+.container {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 60px 24px;
+  /* 60px em cima/baixo para a linha laranja respirar, 24px nos lados */
+  box-sizing: border-box;
 }
 
+/* Linha laranja bem visível acima do título */
 .linhamenu {
-  border: 1px solid #ff9800;
-  width: 3%;
+  display: block;
+  width: 28px;
+  height: 2px;
+  background-color: #e6513a;
+  border: none;
+  margin: 0 0 16px 0;
+  opacity: 1;
+}
+
+/* Título principal "The Team" */
+h2 {
+  font-size: 2.25rem;
+  font-weight: 700;
+  color: #111827;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  margin: 0;
+}
+
+
+/* Parágrafo do cabeçalho com a linha vertical à esquerda */
+.container>div:first-child p {
+  color: #8c939d;
+  font-size: 0.95rem;
+  border-left: 1px solid #e5e7eb;
+  padding-left: 16px;
+  margin: 0;
+}
+
+/* Fotografias mais proporcionais (quase quadradas como na imagem 2) */
+.card-img-top {
+  width: 100%;
+  height: 240px !important;
+  object-fit: cover;
+  object-position: center 15%;
+  background-color: #f3f4f6;
+}
+
+/* Nome de cada membro da equipa */
+.card-title {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #111827;
+  margin-top: 4px;
+  margin-bottom: 4px;
+}
+
+/* Cargo (Creative Director, Head of Design, etc.) */
+.card-text {
+  font-size: 0.85rem;
+  color: #9ca3af;
+  margin-bottom: 16px;
+}
+
+/* Botões sociais circulares iguais aos da imagem 2 */
+.card-body .d-flex {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.card-body .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px !important;
+  height: 32px !important;
+  border-radius: 50% !important;
+  border: 1px solid #e5e7eb !important;
+  background-color: #ffffff !important;
+  color: #4b5563 !important;
+  text-decoration: none !important;
+  transition: all 0.2s ease;
+}
+
+.card-body .btn:hover {
+  border-color: #9ca3af !important;
+  background-color: #f9fafb !important;
+  color: #111827 !important;
 }

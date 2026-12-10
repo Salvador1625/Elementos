@@ -4,17 +4,16 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Elementos</title>
-    <link href="https://jsdelivr.net" rel="stylesheet"
-        integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <title>Team</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
 
     <link rel="stylesheet" href="https://jsdelivr.net">
 
     <link rel="stylesheet" href="css/elementos.css">
 </head>
+<body>
 
-<div class="container py-5">
-
+<br>
     <!-- Cabeçalho alinhado com a largura das fotos -->
     <div
         style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 2.5rem; flex-wrap: wrap; gap: 1rem;">
@@ -29,7 +28,30 @@
             </p>
         </div>
     </div>
+    
+<button class="btn-solid theme-secondary" type="button" data-bs-toggle="menu" data-bs-placement="bottom-start md:bottom-end" aria-expanded="false">
+  Estatisticas
+</button>
+<div class="menu">
+  <a class="menu-item" href="Estatisticas.html">Action</a>
+</div>
 
+<button class="btn-solid theme-secondary" type="button" data-bs-toggle="menu" data-bs-placement="bottom lg:right" aria-expanded="false">
+ informações
+</button>
+<div class="menu">
+  <a class="menu-item" href="informações.html">Action</a>
+</div>
+
+<button class="btn-solid theme-secondary" type="button" data-bs-toggle="menu" data-bs-placement="top-end md:right-start xl:bottom-start" aria-expanded="false">
+ Projetos
+</button>
+<div class="menu">
+  <a class="menu-item" href="projetos.html">Action</a>
+ 
+</div>
+<br>
+<p></p>
     <!-- Grelha dos 4 membros -->
     <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; width: 100%;">
 
@@ -173,9 +195,7 @@
 
 
 
-<script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
-    integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
-    crossorigin="anonymous"></script>
+<script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
 </body>
 
 </html>
